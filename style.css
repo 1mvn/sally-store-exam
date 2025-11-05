@@ -1,0 +1,236 @@
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Roboto", sans-serif;
+}
+
+body{
+    padding: 20px 50px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #fafafa;
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0;
+}
+
+.right{
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+
+.logo{
+    font-size: 24px;
+    font-weight: bold;
+    color: #4d5dc5;
+    font-family: "Dancing Script", cursive;
+}
+
+.search{
+    position: relative;
+}
+
+.search input{
+    padding: 10px 35px;
+    width: 200px;
+    height: 26px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    background-color: #4f5ccc;
+    color: #ffffff;
+}
+
+.search>input::placeholder{
+    color: #ffffff;
+     font-family: "Italiana", sans-serif;
+}
+
+.search>input:focus{
+    outline: none;
+    border-color: #4d5dc5;
+}
+
+.search>i{
+    position: absolute;
+    left: 6px;
+    top: 5.5px;
+    color: #ffffff;
+}
+
+#addProduct{
+    background-color: #4f5ccc;
+    padding: 3.25px 16px;
+    border: none;
+    color: white;
+    font-size: 16px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+#addProduct:hover{
+    background-color: #232188;
+}
+
+main h2 {
+    text-align: left;
+    margin-bottom: 30px;
+    font-size: 2rem;
+    color: #000000;
+    font-family: "Dancing Script", cursive;
+    font-weight: 500;
+    position: relative;
+    color: #4d5dc5;
+    display: flex;
+    justify-content: center;
+}
+
+.products{
+    display: grid;
+    grid-template-columns: auto auto auto auto;
+    gap: 25px;
+}
+
+.card{
+    position: relative;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 2px 4px 8px rgba(35, 47, 145, 0.823);
+}
+
+.card img{
+    padding: 10px;
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+    border-radius: 15px;
+}
+
+.info{
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 18px;    
+    margin-top: 10px;
+}
+
+.info>p{
+    background-color: #4f5ccc;
+    border-radius: 8px;
+    padding: 10px;
+    color: white;   
+}
+
+.card p{
+    padding: 10px;
+    margin-top: 5px;
+    font-size: 15px;
+    font-weight: 600;
+    color: #000236;
+}
+
+.card .actions{
+    position: absolute;
+    top: 200px;
+    right: 15px;
+    display: flex;
+    gap: 4px;
+}
+
+.card .actions button{
+    background: #4f5ccc;
+    border: none;
+    color: white;
+    border-radius: 5px;
+    padding: 5px 8px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.card .actions button:hover{
+    background: rgba(0, 0, 0, 0.7);
+}
+
+.modal-area {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+  background: rgba(17, 24, 123, 0.4);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.modal {
+  width: 600px;
+  background: rgba(255, 255, 255, 0.25);
+  border-radius: 20px;
+  padding: 30px;
+  text-align: center;
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.modal h3 {
+  margin-bottom: 20px;
+  color: #1e2079;
+}
+
+.modal form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.modal form input,
+.modal form textarea {
+  padding: 10px 20px;
+  font-size: 18px;
+  border: none;
+  border-radius: 10px;
+  outline: none;
+  background-color: #232188;
+  color: white;
+}
+
+.modal form input::placeholder {
+  color: white;
+}
+
+.modal form textarea::placeholder {
+  color: white;
+}   
+
+.modal form button {
+  padding: 10px;
+  font-size: 18px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.modal form button[type="submit"] {
+  background-color: rgb(27, 30, 113);
+  color: white;
+}
+
+.modal form button[type="button"] {
+  background-color: rgb(27, 46, 113);
+  color: white;
+}
+
+.hidden {
+  display: none;
+}

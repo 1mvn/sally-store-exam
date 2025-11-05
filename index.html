@@ -1,0 +1,45 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Products</title>
+  <link rel="stylesheet" href="./style.css">
+  <script src="https://kit.fontawesome.com/8f0a38bb60.js" crossorigin="anonymous"></script>
+</head>
+<body>
+
+  <header>
+    <div class="logo">～ SALLY STORE ～</div>
+    <div class="right">
+      <div class="search">
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <input type="text" id="searchInput" placeholder="Search...">
+      </div>
+      <button id="addProduct"><i class="fa-solid fa-user-plus"></i></button>
+    </div>
+  </header>
+
+  <main>
+    <h2>～ All Products ～</h2>
+    <div class="products"></div>
+  </main>
+
+  <div class="modal-area hidden">
+    <div class="modal">
+      <h3>Add new product</h3>
+      <form id="productForm">
+        <input type="text" id="image" placeholder="URL of Image" required>
+        <input type="text" id="name" placeholder="Product name" required>
+        <input type="number" id="price" placeholder="Price" required>
+        <textarea id="description" rows="4" placeholder="Description"></textarea>
+        <button type="submit">Save</button>
+        <button type="button" id="closeModal">Cancel</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="./script.js"></script>
+</body>
+</html>
